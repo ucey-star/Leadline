@@ -1,0 +1,12 @@
+{
+  "title": "Búsqueda de líneas de servicio de plomo",
+  "search.placeholder": "Escriba su dirección en el Área de la Bahía",
+  "cta.lookup": "Consultar",
+  "badge.LEAD": "Probable plomo",
+  "badge.UNKNOWN": "Desconocido",
+  "badge.NON_LEAD": "Sin plomo",
+  "badge.GALVANIZED_REQUIRING_REPLACEMENT": "Galvanizado (reemplazar)",
+  "disclaimer": "Los resultados son informativos y se basan en el inventario público de su compañía de agua. Confirme con su compañía.",
+  "links.request_test": "Solicitar una prueba de agua",
+  "links.protect_your_tap": "Cómo revisar su tubería (EPA)"
+}

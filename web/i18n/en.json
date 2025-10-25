@@ -1,0 +1,12 @@
+{
+  "title": "Lead service line lookup",
+  "search.placeholder": "Type your address",
+  "cta.lookup": "Check",
+  "badge.LEAD": "Likely lead",
+  "badge.UNKNOWN": "Unknown",
+  "badge.NON_LEAD": "Non-lead",
+  "badge.GALVANIZED_REQUIRING_REPLACEMENT": "Galvanized (replace)",
+  "disclaimer": "Results are informational and based on your water system's public inventory. Confirm with your utility.",
+  "links.request_test": "Request a water test",
+  "links.protect_your_tap": "How to check your pipe (EPA)"
+}
